@@ -1,4 +1,4 @@
-# Local Radar — сетевой чат
+﻿# Local Radar — сетевой чат
 
 Учебный проект: консольное приложение на C++ для обмена личными сообщениями в локальной сети
 без центрального сервера. Решение Visual Studio: `local-radar-messanger.slnx`
@@ -37,6 +37,11 @@
 
 ## Скриншоты
 
-- `screenshots/chat_list.png` — список активных пользователей (`/list`);
-- `screenshots/chat_send.png` — отправка сообщения и подтверждение доставки;
-- `screenshots/chat_stub.png` — приём сообщения на стороне собеседника.
+- `screenshots/01_start.png` — запуск программы и список команд;
+- `screenshots/02_empty_list.png` — пустой список участников;
+- `screenshots/03_list.png` — список активных участников;
+- `screenshots/04_send.png` — отправка сообщения и подтверждение доставки;
+- `screenshots/05_receive.png` — приём сообщения собеседником;
+- `screenshots/06_errors.png` — обработка неверных команд;
+- `screenshots/07_robustness.png` — проверка ошибочных пакетов;
+- `screenshots/08_exit.png` — завершение работы командой /exit.
